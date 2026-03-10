@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>✨ Data Mahasiswa ✨</h2>
+
+    <input type="text" id="searchInput" placeholder="🔎 Cari Nama atau NIM">
+
+    <br><br>
+
+    <h3>Tambah Data Mahasiswa</h3>
+    <input type="text" id="nama" placeholder="Nama">
+    <input type="text" id="nim" placeholder="NIM">
+    <input type="text" id="jurusan" placeholder="Jurusan">
+    <input type="number" id="ipk" placeholder="IPK" step="0.01" min="0" max="4">
+
+    <button onclick="tambahData()">Tambah Data</button>
+    <div id="notif"></div>
+
+    <br><br>
+
+    <table id="tabelMahasiswa">
+        <thead>
+            <tr>
+                <th onclick="sortTable(0)">Nama ⬍</th>
+                <th onclick="sortTable(1)">NIM ⬍</th>
+                <th onclick="sortTable(2)">Jurusan ⬍</th>
+                <th onclick="sortTable(3)">IPK ⬍</th>
+                <th>🗑 Hapus???</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Muthia</td>
+                <td>12450123943</td>
+                <td>Teknik Informatika</td>
+                <td>4.0</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Awek</td>
+                <td>12450123950</td>
+                <td>Teknik Kimia</td>
+                <td>3.95</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Mingyu</td>
+                <td>12450123111</td>
+                <td>Teknik Mesin</td>
+                <td>4.0</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Naomi</td>
+                <td>12450123944</td>
+                <td>Proteksi Tanaman</td>
+                <td>3.99</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Riko</td>
+                <td>12450123945</td>
+                <td>Pendidikan Ekonomi</td>
+                <td>3.98</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Ledis</td>
+                <td>12450123946</td>
+                <td>Ilmu Politik</td>
+                <td>3.97</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Lando</td>
+                <td>12450123947</td>
+                <td>Ekonomi Pembangunan</td>
+                <td>2.5</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Kairul</td>
+                <td>12450123948</td>
+                <td>Ilmu Komunikasi</td>
+                <td>3.25</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+
+            <tr>
+                <td>Julianda</td>
+                <td>12450123949</td>
+                <td>Ekonomi Syari'ah</td>
+                <td>3.96</td>
+                <td><button onclick="hapusData(this)">Hapus</button></td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <script src="script.js"></script>
+
+    <div id="toast" class="toast">
+        <span class="icon"></span>
+        <span id="toastMessage">Ups! Isi dulu semua datanya ya!</span>
+    </div>
+
+</body>
+
+</html>
